@@ -22,7 +22,7 @@
     "expo-permissions": "~13.2.0",
     "react": "18.0.0",
     "react-dom": "18.0.0",
-    "react-native": "0.69.9",
+    "react-native": "0.79.2",
     "react-native-gesture-handler": "~2.5.0",
     "react-native-reanimated": "~2.9.1",
     "react-native-screens": "~3.15.0",
