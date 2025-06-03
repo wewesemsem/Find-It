@@ -33,6 +33,7 @@
       "eas": {
         "projectId": "7ffe07c8-fe07-4ba4-b204-52b2244d07c3"
       }
-    }
+    },
+    "plugins": ["expo-dev-client"]
   }
 }
