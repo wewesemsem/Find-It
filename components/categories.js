@@ -1,5 +1,6 @@
 import React, { Component } from 'react';
-import { View, Text, Picker, Button } from 'react-native';
+import { View, Text, Button } from 'react-native';
+import { Picker } from '@react-native-picker/picker';
 import styles from './style';
 import { addBannedItem } from '../store/bannedItems';
 import { connect } from 'react-redux';
