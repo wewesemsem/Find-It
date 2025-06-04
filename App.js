@@ -1,8 +1,9 @@
+import 'react-native-get-random-values';
 import React from 'react';
 import { Provider } from 'react-redux';
 import { Amplify, Analytics } from 'aws-amplify';
 import { withAuthenticator } from 'aws-amplify-react-native';
-import 'react-native-get-random-values';
+
 
 
 import { NavigationContainer } from '@react-navigation/native';
